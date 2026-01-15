@@ -1,0 +1,36 @@
+# YouTube Shorts Auto Analysis System - Phase 1 Dependencies
+
+# YouTube API
+google-api-python-client==2.111.0
+google-auth==2.25.2
+google-auth-oauthlib==1.2.0
+
+# Database
+sqlalchemy==2.0.23
+psycopg2-binary==2.9.9
+alembic==1.13.1
+
+# Task Queue
+celery==5.3.4
+redis==5.0.1
+
+# OpenAI
+openai==1.6.1
+
+# HTTP Client
+httpx==0.26.0
+
+# Configuration
+python-dotenv==1.0.0
+pydantic==2.5.3
+pydantic-settings==2.1.0
+
+# Utilities
+tenacity==8.2.3  # Retry logic
+structlog==23.2.0  # Structured logging
+
+# Testing
+pytest==7.4.3
+pytest-asyncio==0.23.2
+
+yt-dlp>=2024.1.0

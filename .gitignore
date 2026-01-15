@@ -1,0 +1,42 @@
+# --- Python 관련 ---
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+env/
+venv/
+.venv/
+pip-log.txt
+pip-delete-this-directory.txt
+.toast
+.buildpath
+.project
+
+# --- 배포 및 빌드 관련 ---
+dist/
+build/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# --- 환경 변수 및 비밀번호 (중요!) ---
+.env
+.venv
+env/
+venv/
+ENV/
+env.bak/
+venv.bak/
+
+# --- 에디터 및 OS 관련 ---
+.vscode/
+.idea/
+*.swp
+*.swo
+.DS_Store
+Thumbs.db
+
+# --- 데이터베이스 및 로그 ---
+*.log
+*.sqlite3
